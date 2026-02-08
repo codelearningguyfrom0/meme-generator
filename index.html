@@ -46,41 +46,41 @@
                     </div>
                     
                     <div class="control-section">
-                        <label class="section-label" for="topText">
-                            <span class="label-icon">⬆️</span>
-                            Top Text
-                        </label>
-                        <input type="text" id="topText" class="text-input" placeholder="Enter top text...">
+                        <span class="section-label">
+                            <span class="label-icon">✏️</span>
+                            Text
+                        </span>
+                        <button type="button" id="addTextBtn" class="add-text-button">
+                            <span class="button-icon">➕</span>
+                            Add Text
+                        </button>
+                        <div class="text-blocks-list" id="textBlocksList" role="list">
+                            <!-- Text blocks rendered by script -->
+                        </div>
                     </div>
                     
-                    <div class="control-section">
-                        <label class="section-label" for="bottomText">
-                            <span class="label-icon">⬇️</span>
-                            Bottom Text
-                        </label>
-                        <input type="text" id="bottomText" class="text-input" placeholder="Enter bottom text...">
-                    </div>
-                    
-                    <div class="control-section">
-                        <label class="section-label" for="textSize">
-                            <span class="label-icon">🔤</span>
-                            Text Size
-                            <span class="value-display" id="textSizeValue">40px</span>
-                        </label>
+                    <div id="selectedTextPanel" class="control-section selected-text-panel hidden">
+                        <span class="section-label">Selected Text</span>
+                        <label class="input-label" for="selectedTextInput">Content</label>
+                        <input type="text" id="selectedTextInput" class="text-input" placeholder="Edit text...">
+                        <div class="selected-text-row">
+                            <label class="input-label" for="selectedTextSize">Size</label>
+                            <span class="value-display" id="selectedTextSizeValue">40px</span>
+                        </div>
                         <div class="slider-wrapper">
-                            <input type="range" id="textSize" class="slider" min="20" max="100" value="40">
+                            <input type="range" id="selectedTextSize" class="slider" min="16" max="120" value="40">
                         </div>
-                    </div>
-                    
-                    <div class="control-section">
-                        <label class="section-label" for="textColor">
-                            <span class="label-icon">🎨</span>
-                            Text Color
-                        </label>
+                        <div class="selected-text-row">
+                            <label class="input-label" for="selectedTextColor">Color</label>
+                            <span class="color-value" id="selectedColorValue">#ffffff</span>
+                        </div>
                         <div class="color-picker-wrapper">
-                            <input type="color" id="textColor" class="color-picker" value="#ffffff">
-                            <span class="color-value" id="colorValue">#ffffff</span>
+                            <input type="color" id="selectedTextColor" class="color-picker" value="#ffffff">
                         </div>
+                        <button type="button" id="deleteTextBtn" class="delete-text-button">
+                            <span class="button-icon">🗑</span>
+                            Remove
+                        </button>
                     </div>
                     
                     <div class="control-section">
@@ -102,7 +102,7 @@
                         <div class="canvas-overlay">
                             <p class="instruction">
                                 <span class="instruction-icon">👆</span>
-                                Click and drag text to reposition
+                                Click text to select · Drag to move · Drag corners to resize
                             </p>
                         </div>
                     </div>

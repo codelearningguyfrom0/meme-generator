@@ -223,6 +223,113 @@ body {
     color: #adb5bd;
 }
 
+.add-text-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 20px;
+    background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%);
+    border: 2px solid var(--primary-color);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary-dark);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.add-text-button:hover {
+    background: linear-gradient(135deg, #ffe8e8 0%, #ffd6d6 100%);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+.text-blocks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 160px;
+    overflow-y: auto;
+}
+
+.text-block-item {
+    padding: 10px 14px;
+    text-align: left;
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    background: #fafafa;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.text-block-item:hover {
+    border-color: var(--primary-light);
+    background: white;
+}
+
+.text-block-item.selected {
+    border-color: var(--primary-color);
+    background: #fff5f5;
+    font-weight: 600;
+}
+
+.selected-text-panel {
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+}
+
+.selected-text-panel.hidden {
+    display: none !important;
+}
+
+.input-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+    display: block;
+}
+
+.selected-text-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+
+.selected-text-row .input-label {
+    margin-bottom: 0;
+}
+
+.delete-text-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+    padding: 10px 16px;
+    background: #f8f9fa;
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.delete-text-button:hover {
+    background: #fff5f5;
+    border-color: var(--primary-color);
+    color: var(--primary-dark);
+}
+
 .slider-wrapper {
     padding: 8px 0;
 }
