@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <header class="app-header">
+            <h1 class="app-title">
+                Meme Generator
+            </h1>
+            <p class="app-subtitle">Create hilarious memes in seconds</p>
+        </header>
+
+        <div class="main-container">
+            <div class="editor-panel">
+                <div class="panel-header">
+                    <h2>Editor</h2>
+                </div>
+                
+                <div class="controls">
+                    <div class="control-section">
+                        <span class="section-label">
+                            <span class="label-icon">🖼</span>
+                            Templates
+                        </span>
+                        <div class="template-grid" id="templateGrid">
+                            <!-- Templates filled by script from Assets folder -->
+                        </div>
+                    </div>
+                    <div class="control-section">
+                        <label class="section-label" for="imageInput">
+                            <span class="label-icon">📷</span>
+                            Or upload your own
+                        </label>
+                        <div class="file-upload-wrapper">
+                            <input type="file" id="imageInput" accept="image/*" class="file-input">
+                            <label for="imageInput" class="file-upload-label">
+                                <span class="upload-icon">📤</span>
+                                <span class="upload-text">Choose an image</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="control-section">
+                        <label class="section-label" for="topText">
+                            <span class="label-icon">⬆️</span>
+                            Top Text
+                        </label>
+                        <input type="text" id="topText" class="text-input" placeholder="Enter top text...">
+                    </div>
+                    
+                    <div class="control-section">
+                        <label class="section-label" for="bottomText">
+                            <span class="label-icon">⬇️</span>
+                            Bottom Text
+                        </label>
+                        <input type="text" id="bottomText" class="text-input" placeholder="Enter bottom text...">
+                    </div>
+                    
+                    <div class="control-section">
+                        <label class="section-label" for="textSize">
+                            <span class="label-icon">🔤</span>
+                            Text Size
+                            <span class="value-display" id="textSizeValue">40px</span>
+                        </label>
+                        <div class="slider-wrapper">
+                            <input type="range" id="textSize" class="slider" min="20" max="100" value="40">
+                        </div>
+                    </div>
+                    
+                    <div class="control-section">
+                        <label class="section-label" for="textColor">
+                            <span class="label-icon">🎨</span>
+                            Text Color
+                        </label>
+                        <div class="color-picker-wrapper">
+                            <input type="color" id="textColor" class="color-picker" value="#ffffff">
+                            <span class="color-value" id="colorValue">#ffffff</span>
+                        </div>
+                    </div>
+                    
+                    <div class="control-section">
+                        <button id="downloadBtn" class="download-button" disabled>
+                            <span class="button-icon">💾</span>
+                            <span>Download Meme</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="preview-panel">
+                <div class="panel-header">
+                    <h2>Preview</h2>
+                </div>
+                <div class="canvas-container">
+                    <div class="canvas-wrapper">
+                        <canvas id="memeCanvas"></canvas>
+                        <div class="canvas-overlay">
+                            <p class="instruction">
+                                <span class="instruction-icon">👆</span>
+                                Click and drag text to reposition
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
